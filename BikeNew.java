@@ -120,6 +120,7 @@ public class Bike {
 	 */
 	public void setSpeed(double speed) {
 		this.speed = speed;
+/hello/
 	}
 
 
